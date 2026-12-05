@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Muhammad Abdulhakeem – Portfolio</title>
+<meta name="description" content="Portfolio of Muhammad Abdulhakeem, Aerospace Engineering with Pilot Studies student at UCLan: projects, placements and certificates.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Saira+Semi+Condensed:wght@600;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: plain, confident, first person — a student pilot-engineer showing real work
+   IDEA: a flight deck and a flight plan — sky ground, instrument dials, a dashed route linking the experience
+   PICTURE: the marking gauge render in a rounded cockpit-display frame over a sky band with a dashed flight path
+   COLOUR and TYPE: pale sky ground, deep ink, runway-orange accent; Saira Semi Condensed + Source Sans 3
+   LAYOUT: sky hero with dials, alternating project rows, timeline + skills, education tiles, certificate list, orange footer */
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0f1720);--sky:light-dark(#e6f1fa,#14202c);--ink:light-dark(#0c2236,#e6eef5);--muted:light-dark(#4f6274,#9fb2c3);
+--line:light-dark(#cfdfec,#26384a);--acc:light-dark(#d9480f,#ff8a4c);--card:light-dark(#ffffff,#172534)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Saira Semi Condensed","Source Sans 3",sans-serif;line-height:1.05;margin:0;text-wrap:balance}
+h1{font-size:clamp(40px,6vw,56px)}h2{font-size:clamp(32px,4vw,44px);margin-bottom:26px}h3{font-size:25px}
+p{margin:0 0 12px;max-width:68ch}a{color:var(--acc)}
+.wrap{max-width:1180px;margin:0 auto}.band{padding:clamp(40px,5vw,80px) max(5vw,16px)}.sky{background:var(--sky)}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 22px;border-radius:99px;font-weight:600;text-decoration:none;border:2px solid var(--ink);color:var(--ink)}
+.btn.solid{background:var(--acc);border-color:var(--acc);color:#fff}
+a:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 90%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:4px 6px;padding:10px max(5vw,16px)}
+.badge{display:flex;align-items:center;gap:10px;margin-right:auto;font-family:"Saira Semi Condensed",sans-serif;font-size:20px;font-weight:700;color:var(--ink);text-decoration:none}
+.badge i{display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:var(--acc);color:#fff;font-style:normal;font-size:15px}
+nav a:not(.badge){color:var(--ink);text-decoration:none;font-weight:600;padding:7px 12px;border-radius:99px}
+nav a:not(.badge):hover{background:var(--sky)}
+@media(max-width:600px){nav a:not(.badge){font-size:15px;padding:6px 8px}}
+</style>
+<nav><div class="wrap"><a class="badge" href="#top"><i>MA</i>Muhammad Abdulhakeem</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#education">Education</a><a href="#certificates">Certificates</a><a href="#contact">Contact</a></div></nav>
+
+<style>
+.hero{position:relative;background:linear-gradient(180deg,var(--sky),var(--bg));overflow:hidden}
+.hero .grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,4vw,60px);align-items:center;position:relative}
+.route{position:absolute;inset:auto 0 0 0;height:100%;pointer-events:none}
+.course{display:inline-block;font-weight:600;color:var(--acc);margin-bottom:12px}
+.lead{font-size:19px;color:var(--muted);margin:18px 0 26px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.display{margin:0;border-radius:22px;padding:12px;background:#0c2236;box-shadow:0 24px 50px -24px rgba(12,34,54,.55)}
+.display .scr{position:relative;border-radius:14px;overflow:hidden}
+.display img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;background:#8c8f93}
+.display .scr::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 49.6%,rgba(255,255,255,.35) 50%,transparent 50.4%),linear-gradient(90deg,transparent 49.6%,rgba(255,255,255,.35) 50%,transparent 50.4%)}
+.display figcaption{display:flex;justify-content:space-between;gap:12px;color:#c4d4e2;font-size:14px;padding:10px 6px 2px}
+.display figcaption b{color:#fff;font-weight:600}
+.dials{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:44px;position:relative}
+.dial{display:grid;grid-template-columns:auto minmax(0,1fr);gap:14px;align-items:center}
+.dial strong{display:grid;place-items:center;width:92px;height:92px;border-radius:50%;border:6px solid var(--line);border-top-color:var(--acc);border-right-color:var(--acc);background:var(--card);font-family:"Saira Semi Condensed",sans-serif;font-size:24px;color:var(--ink)}
+.dial span{color:var(--muted);font-size:15px;line-height:1.35}
+@media(max-width:900px){.hero .grid{grid-template-columns:minmax(0,1fr)}.dials{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.hero .display{order:-1}.dial strong{width:76px;height:76px;font-size:20px}.dials{grid-template-columns:minmax(0,1fr)}}
+</style>
+<header class="hero band" id="top">
+  <svg class="route" viewBox="0 0 1200 600" preserveAspectRatio="none" aria-hidden="true"><path d="M-20 540 C 300 420, 520 600, 820 360 S 1160 120, 1240 60" fill="none" stroke="var(--acc)" stroke-width="2" stroke-dasharray="8 10" opacity=".35"/></svg>
+  <div class="wrap">
+    <div class="grid">
+      <div>
+        <span class="course">Aerospace Engineering with Pilot Studies · UCLan</span>
+        <h1>Muhammad Abdulhakeem</h1>
+        <p class="lead">First-year student at the University of Lancashire. On a Turing Scheme placement in Aruba I helped design and install a rainwater harvesting system for the local community. I also design parts in SolidWorks and Fusion 360, program Arduino control systems and test electronic circuits.</p>
+        <div class="btns"><a class="btn solid" href="#projects">See my projects</a><a class="btn" href="Muhammad_Abdulhakeem_CV.pdf" target="_blank" rel="noopener">Download CV (PDF)</a></div>
+      </div>
+      <figure class="display">
+        <div class="scr"><img src="img/gauge-render.jpg" alt="CAD render of a marking gauge with a brass head, mahogany handle and stainless steel rod, designed by Muhammad"></div>
+        <figcaption><span><b>Marking gauge</b> · CAD assembly</span><span>10 parts</span></figcaption>
+      </figure>
+    </div>
+    <div class="dials">
+      <div class="dial"><strong>Yr 1</strong><span>Aerospace Engineering with Pilot Studies</span></div>
+      <div class="dial"><strong>D*DD</strong><span>BTEC Level 3 Extended Diploma in Engineering</span></div>
+      <div class="dial"><strong>105h</strong><span>Turing Scheme placement in Aruba</span></div>
+      <div class="dial"><strong>10</strong><span>Certificates in engineering, Arduino and aerospace</span></div>
+    </div>
+  </div>
+</header>
+
+<style>
+.rows{display:grid;gap:clamp(36px,5vw,64px)}
+.row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(22px,4vw,52px);align-items:center}
+.row:nth-child(even) .vis{order:2}
+.vis{border-radius:18px;overflow:hidden;background:#fff;border:1px solid var(--line);min-height:280px;display:grid}
+.vis img{display:block;width:100%;height:100%;max-height:380px;object-fit:contain}
+.vis.cover img{object-fit:cover}
+.panel{padding:28px;display:flex;flex-direction:column;justify-content:flex-end;gap:6px;color:#fff;border:0}
+.panel.sea{background:linear-gradient(160deg,#7cc4ea 0%,#1d78b5 55%,#0c4a78 100%)}
+.panel.sea b{font-family:"Saira Semi Condensed",sans-serif;font-size:clamp(44px,7vw,72px);line-height:1}
+.panel.sea span{color:#dcefff}
+.panel.term{background:#0c2236;justify-content:center}
+.panel.term pre{margin:0;font:14px/1.6 ui-monospace,Consolas,monospace;color:#c4d4e2;overflow-x:auto}
+.panel.term pre em{color:#ff8a4c;font-style:normal}.panel.term pre i{color:#7f97ab;font-style:normal}
+.txt .kind{font-weight:600;color:var(--acc);margin-bottom:6px;display:block}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0 14px;padding:0;list-style:none}
+.tags li{font-size:14px;font-weight:600;padding:3px 11px;border-radius:99px;border:1px solid var(--line);background:var(--card)}
+.txt ul.did{margin:0;padding-left:20px}.txt ul.did li{margin-bottom:4px}
+@media(max-width:800px){.row{grid-template-columns:minmax(0,1fr)}.row:nth-child(even) .vis{order:0}.vis{min-height:220px}}
+</style>
+<section class="band" id="projects"><div class="wrap">
+  <h2>Projects</h2>
+  <div class="rows" id="rows"></div>
+</div></section>
+
+<style>
+.two{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(28px,5vw,70px)}
+.tl{list-style:none;margin:0;padding:0 0 0 40px;position:relative}
+.tl::before{content:"";position:absolute;left:8px;top:8px;bottom:8px;border-left:2px dashed var(--acc);opacity:.6}
+.tl>li{position:relative;padding-bottom:24px}
+.tl>li::before{content:"";position:absolute;left:-40px;top:6px;width:16px;height:16px;border-radius:50%;background:var(--bg);border:4px solid var(--acc)}
+.tl h3{font-size:22px}.tl .when{color:var(--muted);font-size:15px;margin:2px 0 6px}.tl ul{margin:0;padding-left:18px}
+.sk h3{font-size:22px;margin:0 0 10px}.sk h3+ul{margin-bottom:26px}
+.ticks{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 18px}
+.ticks li{padding-left:22px;position:relative}
+.ticks li::before{content:"";position:absolute;left:0;top:.55em;width:10px;height:10px;border-radius:2px;background:var(--acc);transform:rotate(45deg)}
+@media(max-width:860px){.two{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:420px){.ticks{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band sky" id="experience"><div class="wrap two">
+  <div>
+    <h2>Experience</h2>
+    <ol class="tl">
+      <li><h3>Tur Cos Ta Posibel, Aruba</h3><div class="when">Engineering Placement (Turing Scheme) · May 2026 · 105 hours</div>
+        <ul><li>Designed and installed a rainwater harvesting system for the local community</li><li>Designed a dual water supply between the mains and harvested rainwater</li><li>Tested the system and worked with the community on a sustainable solution</li></ul></li>
+      <li><h3>British Heart Foundation</h3><div class="when">Warehouse Operative (Volunteer) · July – September 2026</div>
+        <ul><li>Received, sorted and prepared donated furniture and electrical goods</li><li>Applied safe manual handling practices after health and safety training</li></ul></li>
+      <li><h3>Royal Blackburn Hospital</h3><div class="when">Clinical Engineering Work Shadowing · September 2025</div>
+        <ul><li>Shadowed the Clinical Engineering team during inspection, fault diagnosis, calibration and maintenance of medical equipment</li><li>Saw how engineering is applied where patient safety is critical</li></ul></li>
+      <li><h3>Blackburn College</h3><div class="when">Student Ambassador · September 2024 – July 2025</div>
+        <ul><li>Represented the college at open days and outreach events, leading campus tours</li></ul></li>
+      <li><h3>MorePolythene</h3><div class="when">Warehouse &amp; Sales Support · June 2023</div>
+        <ul><li>Handled stock and answered customer product enquiries</li></ul></li>
+    </ol>
+  </div>
+  <div class="sk" id="skills">
+    <h2>Skills</h2>
+    <h3>Technical</h3>
+    <ul class="ticks"><li>SolidWorks</li><li>Fusion 360</li><li>Engineering drawings</li><li>Assemblies &amp; parts lists</li><li>Mechanical design</li><li>Site measurement &amp; calculations</li><li>Manufacturing processes</li><li>Additive manufacturing</li><li>Arduino / microcontrollers</li><li>Electrical &amp; electronic systems</li><li>Circuit simulation</li><li>Testing &amp; evaluation</li><li>Technical documentation</li><li>Health &amp; safety</li></ul>
+    <h3>Working with people</h3>
+    <ul class="ticks"><li>Teamwork</li><li>Communication</li><li>Public speaking</li><li>Problem solving</li><li>Attention to detail</li><li>Time management</li></ul>
+  </div>
+</div></section>
+
+<style>
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:18px}
+.tile{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px;display:flex;flex-direction:column;gap:6px}
+.tile .yr{color:var(--muted);font-size:15px}
+.tile b{font-family:"Saira Semi Condensed",sans-serif;font-size:21px;line-height:1.15}
+.tile .gr{margin-top:auto;padding-top:10px;font-family:"Saira Semi Condensed",sans-serif;font-size:26px;color:var(--acc)}
+.tile small{color:var(--muted);font-size:15px}
+.tile.now{border:2px solid var(--acc)}
+</style>
+<section class="band" id="education"><div class="wrap">
+  <h2>Education</h2>
+  <div class="tiles">
+    <div class="tile now"><span class="yr">2026 – present</span><b>Aerospace Engineering with Pilot Studies</b><small>University of Lancashire (UCLan) · First year</small><span class="gr">Year 1</span></div>
+    <div class="tile"><span class="yr">2024 – 2026</span><b>BTEC Level 3 Extended Diploma in Engineering</b><small>Blackburn College · Engineering maths, mechanical design, CAD, manufacturing, electrical systems, microcontrollers</small><span class="gr">D*DD</span></div>
+    <div class="tile"><span class="yr">2023 – 2024</span><b>AS Levels &amp; A Level</b><small>Tauheedul Islam Boys’ High School Sixth Form · AS: Maths C, Sociology C, Psychology D, Chemistry E</small><span class="gr">A Level Maths D</span></div>
+    <div class="tile"><span class="yr">2020 – 2023</span><b>GCSEs</b><small>St Bernard’s Catholic High School · Chemistry 7, Physics 6, Biology 6</small><span class="gr">Maths 8 · English 7</span></div>
+  </div>
+</div></section>
+
+<style>
+.clist{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.ci{display:grid;grid-template-columns:120px minmax(0,1fr);gap:16px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px 16px 10px 10px}
+.ci img{display:block;width:120px;height:90px;object-fit:contain;background:#fff;border-radius:8px;border:1px solid var(--line)}
+.ci b{display:block;line-height:1.3}.ci span{display:block;color:var(--muted);font-size:14.5px;margin:3px 0 6px}
+.ci a{font-weight:600;font-size:15px;margin-right:14px}
+@media(max-width:760px){.clist{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:400px){.ci{grid-template-columns:84px minmax(0,1fr)}.ci img{width:84px;height:64px}}
+</style>
+<section class="band sky" id="certificates"><div class="wrap">
+  <h2>Certificates</h2>
+  <div class="clist" id="certs"></div>
+</div></section>
+
+<style>
+footer{background:var(--acc);color:#fff}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:24px;align-items:end}
+footer p{color:#fff3ec}footer a:not(.btn){color:#fff;font-weight:600}
+footer .btn{border-color:#fff;background:#fff;color:#a8380b}
+</style>
+<footer class="band" id="contact"><div class="wrap">
+  <div><h2 style="margin-bottom:10px">Get in touch</h2>
+    <p>I'm open to engineering placements, internships and work experience, especially in aerospace. Email me and I'll get back to you quickly.</p>
+    <p><a href="mailto:muhammadabdulhakeem453@gmail.com">muhammadabdulhakeem453@gmail.com</a> · Blackburn, UK</p></div>
+  <a class="btn" href="Muhammad_Abdulhakeem_CV.pdf" target="_blank" rel="noopener">Download CV (PDF)</a>
+</div></footer>
+
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const list=a=>`<ul class="did">${a.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`;
+const tags=a=>`<ul class="tags">${a.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`;
+const projects=[
+ {kind:"Placement project",t:"Rainwater harvesting system – Aruba",vis:`<div class="vis panel sea"><b>Aruba</b><span>Turing Scheme placement · Tur Cos Ta Posibel · May 2026</span></div>`,
+  tags:["Water systems","Plumbing","Site survey","Sustainability"],
+  did:["Designed, developed and installed a sustainable rainwater harvesting system, with a plumbing network to distribute the collected water","Designed a dual water supply system between the mains and harvested rainwater","Took site measurements and calculated terrain gradient, water collection, pipe sizes and flow rates for a community garden irrigation system","Tested the system to make sure it worked safely and efficiently, working with the local community throughout"]},
+ {kind:"CAD design",t:"Marking gauge",vis:`<div class="vis"><img src="img/gauge-drawing.jpg" alt="Assembly drawing of the marking gauge with a ten-part parts list" loading="lazy"></div>`,
+  tags:["CAD modelling","Technical drawing","Assembly","Revisions"],
+  did:["Modelled all 10 parts of a marking gauge: brass head and end caps, a mahogany handle and stainless steel rod, scribe and fixings","Produced a dimensioned drawing for each part, plus an assembly drawing with a parts list and materials","Redesigned the scribe handle and recorded the change with a revision table and change release notice"]},
+ {kind:"Arduino control",t:"Automatic suitcase wrapping machine",vis:`<div class="vis panel term"><pre><i>// Check if suitcase is present (distance less than 20cm)</i>
+<em>if</em> (distance &lt; 20 &amp;&amp; distance &gt; 0) {
+  suitcaseDetected = true;
+}</pre></div>`,
+  tags:["Arduino C++","Sensors","LCD display","Safety logic"],
+  did:["An ultrasonic sensor detects a suitcase within 20 cm and the 16×2 LCD guides the user","Small or medium buttons set a 5 or 10 second wrap, run twice with the case repositioned between cycles","LEDs, a buzzer and a live countdown show the machine's state","An emergency stop and a case-removed check switch the motor off straight away"]},
+ {kind:"Electronics",t:"Simulation vs practical testing",vis:`<div class="vis"><img src="img/multisim.jpg" alt="Circuit simulation of a transistor amplifier with oscilloscope traces" loading="lazy"></div>`,
+  tags:["Circuit simulation","Oscilloscope","Rectifiers","Amplifiers"],
+  did:["Simulated, built and tested half-wave and full-wave rectifiers, a common emitter amplifier and op-amp amplifiers","Showed full-wave rectification gives a much smoother output (ripple factor 0.48 against 1.21)","Compared measured results with simulation: at 180 Ω ripple rose from 13.2 mV simulated to 14.7 mV measured","Found real amplifiers lose gain at high frequency where the simulation didn't, because of bandwidth limits and parasitic capacitance"]},
+ {kind:"CAD design",t:"Rack and pinion drive",vis:`<div class="vis cover"><img src="img/rack-pinion.jpg" alt="CAD model of a motor driving spur gears that move a rack along a base plate" loading="lazy"></div>`,
+  tags:["CAD assembly","Gears","Mechanisms"],
+  did:["Modelled a motor that drives a pair of spur gears","The gears move a rack along a guide on the base plate","Assembled the parts to check how the mechanism fits together"]}
+];
+document.getElementById('rows').innerHTML=projects.map(p=>`<article class="row">${p.vis}<div class="txt"><span class="kind">${esc(p.kind)}</span><h3>${esc(p.t)}</h3>${tags(p.tags)}${list(p.did)}</div></article>`).join('');
+const li="https://www.linkedin.com/learning/certificates/";
+const certs=[
+ ["aerospace","Aerospace (with Airbus)","Springpod · Oct 2025",""],
+ ["viasat-space","Viasat Beyond: Space (Phase 1)","Springpod · Nov 2025",""],
+ ["practical-engineering","Practical Engineering","LinkedIn Learning · Oct 2026 · 6 hr 2 min",li+"a1fd3fde85b97326a62a454fefa223d7715746e1d332be68410698d2d1f8498c"],
+ ["arduino-foundations","Learning Arduino: Foundations","LinkedIn Learning · Nov 2026 · 1 hr 6 min",li+"5d5e36b9cbd4c64f9c14cc4d2ea233648c519290cc10cdf456f02fdc0b141656"],
+ ["arduino-analog","Learning Arduino: Interfacing with Analog Devices","LinkedIn Learning · Nov 2026 · 1 hr 34 min",li+"61e059a47e92b8ff62da5af418716e6307e80d6f5c571a026c87e10491b4cc1d"],
+ ["python-excel","Advanced Python in Excel: Data Analysis and Visualization","LinkedIn Learning · Oct 2026 · 48 min",li+"a037831156b8df0d3300992d743715ebf714afc0b093f8778a5a63028a0cd0db"],
+ ["cybersecurity-ai","Cybersecurity Awareness: AI and Emerging Threats","LinkedIn Learning · Oct 2026 · 48 min",li+"f1506d86bb86c9e96043ffc234379e4c8ba9acd43dfc382d11671ee9c27fdb97"],
+ ["product-manager","Becoming a Product Manager: A Complete Guide","LinkedIn Learning · Oct 2026 · 11 IIBA CDUs",li+"c3e884d318cc8003ee6c71bac5d403f2700129c4f95aebe3430e6cb6b5c06f07"],
+ ["hospital-shadowing","Work shadowing – East Lancashire Teaching Hospitals NHS Trust","Royal Blackburn Hospital · Sep 2025",""],
+ ["work-placement","Work Placement Certificate","Blackburn College · Dec 2024",""]];
+document.getElementById('certs').innerHTML=certs.map(([f,t,d,v])=>`<article class="ci"><img src="certs/${f}.jpg" alt="Certificate: ${esc(t)}" loading="lazy">
+<div><b>${esc(t)}</b><span>${esc(d)}</span><a href="certs/${f}.pdf" target="_blank" rel="noopener">View</a>${v?`<a href="${v}" target="_blank" rel="noopener">Verify</a>`:''}</div></article>`).join('');
+}
+</script>
+</body>
+</html>
