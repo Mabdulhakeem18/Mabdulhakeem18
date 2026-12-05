@@ -237,7 +237,7 @@ const certs=[
  ["hospital-shadowing","Work shadowing – East Lancashire Teaching Hospitals NHS Trust","Royal Blackburn Hospital · Sep 2025",""],
  ["work-placement","Work Placement Certificate","Blackburn College · Dec 2024",""]];
 document.getElementById('certs').innerHTML=certs.map(([f,t,d,v])=>`<article class="ci"><img src="certs/${f}.jpg" alt="Certificate: ${esc(t)}" loading="lazy">
-<div><b>${esc(t)}</b><span>${esc(d)}</span><a href="certs/${f}.pdf" target="_blank" rel="noopener">View</a>${v?`<a href="${v}" target="_blank" rel="noopener">Verify</a>`:''}</div></article>`).join('');
+<div><b>${esc(t)}</b><span>${esc(d)}</span><a href="certs/${f}.pdf" target="_blank" rel="noopener">View certificate</a></div></article>`).join('');
 }
 </script>
 </body>
